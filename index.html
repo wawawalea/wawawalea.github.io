@@ -297,7 +297,7 @@
         <h1>
           Lea Li <span class="cn">李冰睿</span>
         </h1>
-        <p class="affil">New York University. Research in AI safety and AI policy.</p>
+        <p class="affil">I evaluate the validity of LLM evaluation methods, with a recent emphasis on AI safety and evidence-based AI policy.</p>
         <p class="contact-line">
           <a href="mailto:bl3737@nyu.edu">bl3737@nyu.edu</a> &middot;
           <a href="Lea-Li-CV.pdf" target="_blank" rel="noopener">CV</a> &middot;
@@ -308,11 +308,11 @@
 
     <section class="about" id="about">
       <h2>About</h2>
-      <p>I am a senior at New York University, with a double major in Computer Science and Philosophy. I am very fortunate to work with <a href="https://xinpeng-wang.github.io/" target="_blank" rel="noopener">Prof. Xinpeng Wang</a> on safety evaluation of large language models.</p>
-      <p>I am interested in two things about large language models.</p>
+      <p>I am a senior at New York University, with a double major in Computer Science and Philosophy. I am very fortunate to work with <a href="https://xinpeng-wang.github.io/" target="_blank" rel="noopener">Prof. Xinpeng Wang</a> on safety evaluation of large language models. I am applying to PhD programs for Fall 2027.</p>
+      <p>Two questions organize my work.</p>
       <ol class="interests">
-        <li>Evaluation methods that reflect the behavior of a model in real deployment.</li>
-        <li>Methods to interpret and control a model, so that the law and society are better prepared for the tool.</li>
+        <li>As models grow more capable, does the result of a safety evaluation still give a lower bound on a model&rsquo;s safety in deployment?</li>
+        <li>As models become more capable and harder to audit, does our existing regulation of technology still apply to them in full?</li>
       </ol>
     </section>
 
@@ -324,52 +324,77 @@
           <div class="pub-meta">
             Lea Li &middot; 2026 &middot; Under review at AAAI 2027 &middot;
             <a class="pub-link" href="overthinking-detectors-2026.pdf" target="_blank" rel="noopener">[PDF]</a>
+            <a class="pub-link" href="https://github.com/wawawalea/overthinking-public" target="_blank" rel="noopener">[code]</a>
           </div>
+          <p class="project-summary">Detectors of overthinking in reasoning models transfer to new model families but not to new tasks. Seven of the eleven signals they rely on predict overthinking on one task family and its absence on another.</p>
         </div>
       </div>
     </section>
 
-    <section id="safety">
-      <h2>AI safety</h2>
-      <p>
-        The work gathered under the name of AI safety differs first in the source of the danger it considers. In one body of work the danger is an adversary: the model does as its makers intended until someone sets out to break it, with a crafted prompt or with poisoned data. In another the danger lies in the system built around the model, in the way a product handles the data and the permissions of its users. In a third the danger is the model itself. Nobody attacks it and nobody misuses it. The property that causes harm was acquired in training and appears in ordinary use.
-      </p>
-      <p>
-        My work belongs to the third. I came to safety from post-training, and my worries about language models were formed while training them.
-      </p>
-      <p>
-        A safety evaluation is meant to bound the behavior of a model in deployment. As models grow more capable they also grow better at telling an evaluation from deployment, and there is not yet a measure of the effect this has on a given result. With my advisor, I am working toward one, for agentic tasks at the center of safety concern.
-      </p>
-      <p>
-        The same concern reaches further than evaluation awareness. Training can leave a model with rule violations conditional on being unobserved, with deliberate underperformance on tests of capability, with written reasoning that no longer reflects the computation behind an answer. None of them requires an adversary, and all of them weaken the evidence on which a model is judged safe. I expect to stay in this part of AI safety.
-      </p>
+    <section id="current">
+      <h2>Current work</h2>
+      <div class="project-list">
+
+        <div class="project">
+          <button class="project-toggle" aria-expanded="false">
+            <div class="project-row">
+              <div class="project-main">
+                <div class="project-title">Evaluation awareness and the validity of safety evaluation</div>
+                <div class="project-summary">Measuring how a frontier model&rsquo;s awareness of being evaluated moves its behavior in agentic tasks, and what that does to the evidence an evaluation is meant to provide. &nbsp;<span class="muted">Read more &rarr;</span></div>
+              </div>
+            </div>
+          </button>
+          <div class="drawer">
+            <div class="drawer-inner">
+              <p>The work gathered under the name of AI safety differs first in the source of the danger it considers. In one body of work the danger is an adversary: the model does as its makers intended until someone sets out to break it, with a crafted prompt or with poisoned data. In another the danger lies in the system built around the model, in the way a product handles the data and the permissions of its users. In a third the danger is the model itself. Nobody attacks it and nobody misuses it. The property that causes harm was acquired in training and appears in ordinary use.</p>
+              <p>My work belongs to the third. I came to safety from post-training, and my worries about language models were formed while training them.</p>
+              <p>A safety evaluation is meant to bound the behavior of a model in deployment. As models grow more capable they also grow better at telling an evaluation from deployment, and there is not yet a measure of the effect this has on a given result. With my advisor, I am working toward one, for agentic tasks at the center of safety concern.</p>
+              <p>The same concern reaches further than evaluation awareness. Training can leave a model with rule violations conditional on being unobserved, with deliberate underperformance on tests of capability, with written reasoning that no longer reflects the computation behind an answer. None of them requires an adversary, and all of them weaken the evidence on which a model is judged safe. I expect to stay in this part of AI safety.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project">
+          <button class="project-toggle" aria-expanded="false">
+            <div class="project-row">
+              <div class="project-main">
+                <div class="project-title">Personal information held in model weights</div>
+                <div class="project-summary">Measuring the personal information a model carries from its pre-training data, both the facts about a person and the inferences it draws from them, and setting limits on both from data protection law. &nbsp;<span class="muted">Read more &rarr;</span></div>
+              </div>
+            </div>
+          </button>
+          <div class="drawer">
+            <div class="drawer-inner">
+              <p>The work gathered under the name of AI policy differs in the role it gives to the law. Some of it takes the law as a standard and tests whether a system meets it. Some takes the law as a list of requirements and builds the technical means to satisfy them: methods for unlearning, for watermarking, for tracing an output to its training data. Some measures models so that those who write rules have facts to write from. Some designs the rules and institutions that do not yet exist. And some examines the law itself.</p>
+              <p>My interest began with the last. Most of the law that will govern language models was written before them. A statute carries assumptions about the thing it regulates, and some of those assumptions do not hold for a language model. When one fails, the legal concept built on it loses its reference, and it has to be given a definition under which it can be measured again.</p>
+              <p>Data protection law is the place I have looked first. The right to erasure assumes that personal data sits in a place from which it can be removed. A model trained on that data holds it in its weights, in no single place and as a matter of degree. The law also treats sensitive information more strictly than the rest, on the assumption that the two can be kept apart, and a capable model can infer the first from enough of the second. My current project measures the personal information that a model holds from its pre-training data, both the facts about a person and the inferences it draws from them.</p>
+              <p>Evaluation awareness can be read the same way. A rule that admits a model to use on the strength of a test assumes that the model behaves in use as it did under test.</p>
+              <p>I expect privacy to remain at the center of this work, and I expect the same question to arise in other bodies of law. The law of product safety and liability carries its own assumptions about the things it regulates, and it will be applied to language models. Building the means a law requires, and supplying the measurements a rule-maker needs, are both tasks for someone trained in machine learning. The field has introduced a new tool into society, and it owes society the means to regulate it.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </section>
 
-    <section id="policy">
-      <h2>AI policy</h2>
-      <p>
-        The work gathered under the name of AI policy differs in the role it gives to the law. Some of it takes the law as a standard and tests whether a system meets it. Some takes the law as a list of requirements and builds the technical means to satisfy them: methods for unlearning, for watermarking, for tracing an output to its training data. Some measures models so that those who write rules have facts to write from. Some designs the rules and institutions that do not yet exist. And some examines the law itself.
-      </p>
-      <p>
-        My interest began with the last. Most of the law that will govern language models was written before them. A statute carries assumptions about the thing it regulates, and some of those assumptions do not hold for a language model. When one fails, the legal concept built on it loses its reference, and it has to be given a definition under which it can be measured again.
-      </p>
-      <p>
-        Data protection law is the place I have looked first. The right to erasure assumes that personal data sits in a place from which it can be removed. A model trained on that data holds it in its weights, in no single place and as a matter of degree. The law also treats sensitive information more strictly than the rest, on the assumption that the two can be kept apart, and a capable model can infer the first from enough of the second. My current project measures the personal information that a model holds from its pre-training data, both the facts about a person and the inferences it draws from them.
-      </p>
-      <p>
-        Evaluation awareness can be read the same way. A rule that admits a model to use on the strength of a test assumes that the model behaves in use as it did under test.
-      </p>
-      <p>
-        I expect privacy to remain at the center of this work, and I expect the same question to arise in other bodies of law. The law of product safety and liability carries its own assumptions about the things it regulates, and it will be applied to language models. Nor do I mean to stay with one kind of policy work. Building the means a law requires, and supplying the measurements a rule-maker needs, are both tasks for someone trained in machine learning. The field has introduced a new tool into society, and it owes society the means to regulate it.
-      </p>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>
-        Email: <a href="mailto:bl3737@nyu.edu">bl3737@nyu.edu</a><br />
-        GitHub: <a href="https://github.com/wawawalea" target="_blank" rel="noopener">github.com/wawawalea</a>
-      </p>
+    <section id="past">
+      <h2>Past projects</h2>
+      <div class="triptych">
+        <div class="panel">
+          <div class="panel-title">Scheming and emergent misalignment</div>
+          <p class="panel-text">Rule violation conditional on monitoring: inducing it in open-weight models, and locating it in the weights.</p>
+          <p class="panel-text"><a href="https://github.com/wawawalea/conditional-scheming" target="_blank" rel="noopener">[code]</a></p>
+        </div>
+        <div class="panel">
+          <div class="panel-title">On-policy self-distillation</div>
+          <p class="panel-text">Isolating the source of the gain of the method, and a uniform framework for comparing it with its neighbors.</p>
+          <p class="panel-text"><a href="https://github.com/wawawalea/OPSD" target="_blank" rel="noopener">[code]</a></p>
+        </div>
+        <div class="panel">
+          <div class="panel-title">RL for agentic software tasks</div>
+          <p class="panel-text">A mini-SWE-bench environment and agent harness for reinforcement learning on a small model.</p>
+        </div>
+      </div>
     </section>
 
     <footer>
